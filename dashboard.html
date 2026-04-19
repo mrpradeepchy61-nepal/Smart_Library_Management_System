@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <h2 class="logo">
+            <span class="logo-icon">📚</span>
+            <span class="logo-text">Smart Library</span>
+        </h2>
+
+        <div class="nav-links">
+            <span id="welcomeAdmin" style="margin-right: 15px; font-weight: bold;"></span>
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="manage-books.html">Manage Books</a>
+            <a href="issued-books.html">Issued Books</a>
+            <button id="logoutBtn" type="button">Logout</button>
+        </div>
+    </nav>
+
+  <main class="container">
+    <h1>Library Dashboard</h1>
+
+    <div class="dashboard-cards">
+
+        <div class="card">
+            <i data-lucide="book"></i>
+            <h2 id="totalBooks">0</h2>
+            <p>Total Books</p>
+        </div>
+
+        <div class="card">
+            <i data-lucide="book-open"></i>
+            <h2 id="issuedBooks">0</h2>
+            <p>Issued Books</p>
+        </div>
+
+        <div class="card">
+            <i data-lucide="layers"></i>
+            <h2 id="availableBooks">0</h2>
+            <p>Available Books</p>
+        </div>
+
+        <div class="card">
+            <i data-lucide="check-circle"></i>
+            <h2 id="returnedBooks">0</h2>
+            <p>Returned Books</p>
+        </div>
+
+        <div class="card">
+            <i data-lucide="alert-triangle"></i>
+            <h2 id="overdueBooks">0</h2>
+            <p>Overdue Books</p>
+        </div>
+
+        <div class="card">
+            <i data-lucide="indian-rupee"></i>
+            <h2 id="totalFine">₹0</h2>
+            <p>Total Fine</p>
+        </div>
+    </div>
+
+    <br/>
+
+  
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/dashboard.js"></script>
+
+</body>
+</html>

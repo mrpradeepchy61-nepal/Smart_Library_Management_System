@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Smart Library</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <h2 class="logo">
+      <span class="logo-icon">📚</span>
+      <span class="logo-text">Smart Library</span>
+    </h2>
+
+    <div class="nav-links">
+      <a href="index.html" >Home</a>
+      <a href="login.html" class="active">Login</a>
+      <a href="signup.html">Signup</a>
+    </div>
+  </div>
+
+  <main class="form-container">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <input type="email" id="loginEmail" placeholder="Enter email" required />
+      <input type="password" id="loginPassword" placeholder="Enter password" required />
+      <button type="submit">Login</button>
+    </form>
+    <p id="loginMessage"></p>
+  </main>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

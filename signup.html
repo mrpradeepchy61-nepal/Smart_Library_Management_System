@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signup - Smart Library</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <h2 class="logo">
+      <span class="logo-icon">📚</span>
+      <span class="logo-text">Smart Library</span>
+    </h2>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="login.html" >Login</a>
+      <a href="signup.html" class="active">Signup</a>
+    </div>
+  </div>
+
+  <main class="form-container">
+    <h2>Signup</h2>
+
+    <form id="signupForm">
+      <input type="text" id="signupName" placeholder="Enter full name" required />
+      <input type="email" id="signupEmail" placeholder="Enter email" required />
+      <input type="password" id="signupPassword" placeholder="Enter password" required />
+
+      <button type="button" id="sendOtpBtn">Send Verification Code</button>
+
+      <div id="otpSection" style="display: none; margin-top: 15px;">
+        <input
+          type="text"
+          id="signupOtp"
+          placeholder="Enter 8-digit verification code"
+          maxlength="8"
+        />
+        <button type="submit" id="verifyOtpBtn">Verify Code</button>
+      </div>
+    </form>
+
+    <p id="signupMessage"></p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

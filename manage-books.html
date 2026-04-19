@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Books</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <h2 class="logo">
+            <span class="logo-icon">📚</span>
+            <span class="logo-text">Smart Library</span>
+        </h2>
+        <div class="nav-links">
+            <span id="welcomeAdmin" style="margin-right: 15px; font-weight: bold;"></span>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="manage-books.html" class="active">Manage Books</a>
+            <a href="issued-books.html">Issued Books</a>
+            <button id="logoutBtn" type="button">Logout</button>
+        </div>
+    </nav>
+
+  <main class="container">
+    <h1 >Manage Books</h1>
+    <div class="search-box">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by title, author, or category..."
+        />
+
+        <select id="categoryFilter">
+            <option value="">All Categories</option>
+        </select>
+
+        <button type="button" id="clearSearchBtn">Clear</button>
+    </div>
+
+    <p id="resultCount"></p>
+
+    <p style="margin-bottom: 20px;">
+   
+    </p>
+
+    <div class="form-container">
+      <h2 id="formHeading">Add New Book</h2>
+
+      <form id="bookForm">
+        <input type="text" id="title" placeholder="Book Title" required />
+        <input type="text" id="author" placeholder="Author Name" required />
+        <input type="text" id="category" placeholder="Category" />
+        <input type="number" id="totalCopies" placeholder="Total Copies" required min="1" />
+        <textarea id="description" placeholder="Book Description"></textarea>
+
+        <button type="submit" id="bookSubmitBtn">Add Book</button>
+        <button type="button" id="cancelEditBtn" style="display: none; margin-top: 10px;">
+          Cancel Edit
+        </button>
+      </form>
+
+      <p id="bookMessage"></p>
+    </div>
+
+    <div class="table-section">
+      <h2>All Books</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Category</th>
+            <th>Total</th>
+            <th>Available</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="booksTableBody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/books.js"></script>
+</body>
+</html>
